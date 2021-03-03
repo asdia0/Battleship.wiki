@@ -1,0 +1,2 @@
+# Welcome to the Battleship wiki!
+This is a wiki detailing how to use the Battleship application by [asdia0](https://github.com/asdia0). It is written solely in C#. For step-by-step instructions on how to install the application, head over to the [Installation article](Installation.md).
